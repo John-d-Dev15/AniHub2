@@ -1,0 +1,125 @@
+body{
+    font-family: "Poppins" ,sans-serif;
+    background-color: aquamarine;
+    text-align: center;
+    opacity: 0;
+    animation: fadeIn 1.5s ease forwards;
+}
+
+@keyframes fadeIn{
+    to{
+        opacity: 1
+    }
+}
+
+
+#head{
+    border: 2px solid floralwhite;
+    border-radius: 10px;
+    height: 600px;
+    width: 1330px;
+    background: linear-gradient(red,blue);
+}
+
+#int{
+    border: 3px solid black;
+    border-radius: 10px;
+    padding: 40px;
+    margin: 30px;
+    width: 200px;
+    position:relative;
+    left: 480px;
+    background: linear-gradient(to left,purple,red,blue)
+}
+
+#a{border-radius: 5px; box-shadow: 10px;}
+#b{border-radius: 5px; box-shadow: 10px;}
+#c{border-radius: 5px; box-shadow: 10px;}
+#d{border-radius: 5px; box-shadow: 10px;}
+#e{border-radius: 5px; box-shadow: 10px;}
+#f{border-radius: 5px; box-shadow: 10px;}
+
+#a{
+    transition: transform 0.8s ease;
+}
+
+#a:hover{
+    transform: scale(1.1)
+}
+#b{
+    transition: transform 0.8s ease;
+}
+
+#b:hover{
+    transform: scale(1.1)
+}
+#c{
+    transition: transform 0.8s ease;
+}
+
+#c:hover{
+    transform: scale(1.1)
+}
+#d{
+    transition: transform 0.8s ease;
+}
+
+#d:hover{
+    transform: scale(1.1)
+}
+#e{
+    transition: transform 0.8s ease;
+}
+
+#e:hover{
+    transform: scale(1.1)
+}
+#f{
+    transition: transform 0.8s ease;
+}
+#f:hover{
+    transform: scale(1.1)
+}
+#g{
+    transition: transform 0.8s ease;
+}
+#g:hover{
+    transform: scale(1.1)
+}
+
+.tr{
+    transition: transform 1s ease;
+}
+
+.tr:hover{
+    transform: scale(1.1)
+}
+
+#bh::after{
+    color: red
+}
+#bh{
+    transition: transform 0.8s ease;
+}
+#bh:hover{
+    transform: scale(1.1)
+}
+#bhh{
+    transition: transform 0.8s ease;
+}
+#bhh:hover{
+    transform: scale(1.1)
+}
+
+.download-btn{
+    padding: 10px 20px;
+    background: black;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.download-btn:hover{
+    background: grey;
+}
+

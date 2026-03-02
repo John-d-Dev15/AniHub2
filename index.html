@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        #is{
+            border-radius: 5px;
+            transition: transform 0.8s ease;
+        }
+
+        #is:hover{
+            transform: scale(1.1);
+            color: tomato;
+        }
+    </style>
+</head>
+<body>
+    <h1 align="center">AniHub</h1>
+    <div id="head">
+        <h2 align="center"><p>Sign-in</p></h2>
+        <h3 align="center">To have access to  all your
+            favorite anime's</h3>
+
+            <div id="int">
+                <form action="hub.html" method="GET">
+                    <label>Online ID:</label>
+                    <input type="text" name="Online ID" required placeholder="Your nickname online" id="a"><br><br>
+                    <label>Email:</label>
+                    <input type="email" name="Email" required placeholder="AniHub@gmail.com" id="b"><br><br>
+                    <label>Pass-code:</label>
+                    <input type="password" name="pass-code" required placeholder="werty9876vngt" id="c"><br><br>
+                    <label>Age:</label>
+                    <input type="number" name="Age" id="d" required placeholder="18" min="18" max="100"><br><br>
+                    <label>Gender:</label>
+                    <select id="e">
+                        <option>Male</option>
+                        <option>Female</option>
+                        <option>Rather not say</option>
+                    </select><br><br>
+                    <label>country:</label>
+                    <select id="f">
+                        <option>NIGEGRIA</option>
+                        <option>ANGOLA</option>
+                        <option>UK</option>
+                        <option>USA</option>
+                        <option>BRAZIL</option>
+                        <option>CANADA</option>
+                        <option>SOMALIA</option>
+                        <option>CHINA</option>
+                        <option>JAPAN</option>
+                        <option>SOUTH KOREA</option>
+                        <option>GERMANY</option>
+                        <option>BELGUIM</option>
+                        <option>SOUTH AFRICA</option>
+                        <option>TUNISIA</option>
+                        <option>FINLAND</option>
+                        <option>DENMARK</option>
+                        <option>ITALY</option>
+                        <option>MEXICO</option>
+                        <option>JAMIACA</option>
+                        <option>IRAN</option>
+                        <option>CHILE</option>
+                        <option>ISRAEL</option>
+                        <option>SWEDEN</option>
+                        <option>MORACCO</option>
+                        <option>NIGER</option>
+                        <option>CAMEROON</option>
+                    </select><br><br>
+                   <input type="submit" id="is">
+                </form>
+            </div>
+    </div>
+</body>
+</html>
